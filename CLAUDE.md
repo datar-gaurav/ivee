@@ -49,7 +49,7 @@ Firmware reaches users prebuilt: a `v*` tag runs `.github/workflows/release.yml`
 
 ## Known risks / open items
 - [ ] Verify torch 2.2.2 CPU wheel runs on the no-AVX Celeron (the installer smoke-tests it). If not, switch Silero VAD to ONNX or try a different torch build.
-- [ ] The Linux installer, the config page's apply flow and the release workflow are untested end to end (written Oct 2026; tested: unit tests, shellcheck, the Mac path). Test on a fresh Debian VM and a Raspberry Pi, and run the release workflow once.
+- [ ] The Linux installer and the config page's apply flow are untested end to end (written Oct 2026; tested: unit tests, shellcheck, the Mac path). Test on a fresh Debian VM and a Raspberry Pi. The release workflow has run successfully (v0.1.0, v0.1.1).
 - [x] The device resolves `ivee.local` (lwIP mDNS queries; verified Oct 2026 end to end on a real board: browser flash, Wi-Fi setup only, run-mac.sh publishing ivee.local, conversation works). Untested: avahi on a real Linux server (works in a container), networks that block multicast.
 - [ ] The Wi-Fi setup page's Advanced tab Save didn't reach the device once (no "Saved settings" in the serial log even though the user saw a confirmation). Not reproduced or explained.
 - [ ] English wake word: test "speel" (MultiNet7 phrase) with children's voices; consider a trained WakeNet model.
